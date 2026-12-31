@@ -322,7 +322,7 @@ function build(S){ // S gets helpers; returns ordered pages
     p.links=p.links.filter(l=>l.to&&set.has(l.to));return p}}))}
 
 const $=i=>document.getElementById(i),el=(t,p={},...k)=>{const e=document.createElement(t);for(const a in p)a in e&&a!=='list'?e[a]=p[a]:e.setAttribute(a,p[a]);e.append(...k);return e};
-const CREDIT='Made by The Lory Edit · @lorywithai';
+const CREDIT='Made by The Lory Edit · @lorycreatewithai';
 const uic=(n,s=20,w=2)=>{const v=document.createElementNS('http://www.w3.org/2000/svg','svg');for(const[a,b]of Object.entries({width:s,height:s,viewBox:'0 0 24 24',fill:'none',stroke:'currentColor','stroke-width':w,'stroke-linecap':'round','stroke-linejoin':'round','aria-hidden':'true'}))v.setAttribute(a,b);const p=document.createElementNS(v.namespaceURI,'path');p.setAttribute('d',ICONS[n].map(q=>q[0]+q.slice(1).join(' ')).join(''));v.append(p);return v};
 const DEF=()=>({v:1,id:'soft',name:'',title:'2027',line:null,color:null,start:1,on:{year:true,challenge:true,months:true,weeks:true,reviews:true,money:true,notes:true},noteN:4,paper:'lined',colA:'Work',colB:'Me',word:'gentle',time:['slow mornings','good friends','long walks','reading in bed'],goals:['Read 24 books','Save for the trip','Learn something new'],habits:['Water','Sleep','Move','',''],chName:'',chGoal:'',days:30,saving:'',photos:{},n:9,
   stickers:[{i:1,d:'check',p:'cover',s:32,x:277,y:787,w:98,r:0},{i:2,d:'check',p:'cover',s:34,x:277,y:883,w:98,r:0},{i:3,d:'check',p:'cover',s:31,x:754,y:742,w:88,r:20},{i:4,d:'check',p:'cover',s:11,x:396,y:967,w:102,r:-10}]});
